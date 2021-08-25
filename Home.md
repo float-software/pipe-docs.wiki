@@ -1,1 +1,3 @@
-Welcome to the pipe-docs wiki!
+Olá!
+
+Esta é a documentação do pipelink.
